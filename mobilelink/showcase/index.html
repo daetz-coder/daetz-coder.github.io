@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Manage Codex, Claude Code, and DeepSeek Harness in one place and pick up your Mac conversations on your phone.">
+<title>MobileLink · Your Mac agents on your phone</title>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<header>
+  <a class="brand" href="#top"><img src="icon.png" width="34" height="34" alt="">MobileLink</a>
+  <nav aria-label="Main navigation"><a href="#screenshots">Screenshots</a><a href="https://github.com/daetz-coder/MobileLink">GitHub</a><a class="language-switch" href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-label="阅读中文版">中文</a></nav>
+</header>
+<main id="top">
+  <section class="hero tourhero">
+    <div class="pitch">
+      <p class="platform">MAC HOST · ANDROID &amp; iOS</p>
+      <h1>One project.<br>Multiple agents.</h1>
+      <p class="intro">Start a task on your Mac. Pick up the same conversation on your phone, check what needs you, and edit the next instruction before it runs.</p>
+      <a class="button" href="#setup">Connect your Mac</a>
+    </div>
+    <figure class="tour-player">
+      <video controls playsinline preload="metadata" poster="tour/poster.png" aria-label="MobileLink product walkthrough"><source src="tour/tour.mp4" type="video/mp4"></video>
+      <figcaption>A guided walkthrough of a demo workspace, captured on Android and in the iOS Simulator.</figcaption>
+    </figure>
+  </section>
+
+  <section class="frames" id="screenshots">
+    <h2>A look at the app</h2>
+    <p>The screenshots use a fictional user, Riley, and a demo project called Tidebook. Tap any image to open it at full size.</p>
+    <div class="framegrid">
+      <figure><a href="privacy-demo/01-project-agents.png"><img src="privacy-demo/01-project-agents.png" width="1080" height="2175" alt="Chats showing Codex, Claude Code, and DeepSeek Harness under Tidebook" loading="lazy"></a><figcaption><strong>Chats.</strong> See all three agents working in the same project, along with their status, queue and subagents.</figcaption></figure>
+      <figure><a href="privacy-demo/04-task-status.png"><img src="privacy-demo/04-task-status.png" width="1080" height="2175" alt="Recent with approvals, failures, and a task ready for review" loading="lazy"></a><figcaption><strong>Recent.</strong> Find approvals, failed tasks, and results waiting for you to review.</figcaption></figure>
+      <figure><a href="privacy-demo/11-settings.png"><img src="privacy-demo/11-settings.png" width="1080" height="2175" alt="Settings with Riley-Mac, environment management, background sync, and usage" loading="lazy"></a><figcaption><strong>Settings.</strong> Manage your Macs, change connection routes, or open Usage.</figcaption></figure>
+      <figure><a href="privacy-demo/02-resume-conversation.png"><img src="privacy-demo/02-resume-conversation.png" width="1080" height="2175" alt="The original Codex conversation with a reply, tool activity, and two working subagents" loading="lazy"></a><figcaption><strong>Continue the conversation.</strong> Read the thread from your Mac and see what the agent has already done.</figcaption></figure>
+      <figure><a href="privacy-demo/03-edit-queue.png"><img src="privacy-demo/03-edit-queue.png" width="1080" height="2175" alt="An instruction in the agent queue open in the message editor" loading="lazy"></a><figcaption><strong>Edit the next instruction.</strong> Change or cancel a queued message before the agent starts it.</figcaption></figure>
+      <figure><a href="privacy-demo/12-queue-saved.png"><img src="privacy-demo/12-queue-saved.png" width="1080" height="2175" alt="The revised instruction is visible in the agent queue" loading="lazy"></a><figcaption><strong>Check the saved edit.</strong> Read the updated instruction back in the Mac queue before it runs.</figcaption></figure>
+      <figure><a href="privacy-demo/09-code-diff.png"><img src="privacy-demo/09-code-diff.png" width="1080" height="2175" alt="Workspace showing the Git diff for the demo sync queue" loading="lazy"></a><figcaption><strong>Read the diff.</strong> Open a changed file and check the exact lines from your phone.</figcaption></figure>
+      <figure><a href="privacy-demo/10-result-review.png"><img src="privacy-demo/10-result-review.png" width="1080" height="2175" alt="Workspace result with options to mark it reviewed or ask another agent" loading="lazy"></a><figcaption><strong>Pass the work along.</strong> Ask another agent to review the result with the original branch and report in the draft.</figcaption></figure>
+      <figure><a href="privacy-demo/16-review-draft.png"><img src="privacy-demo/16-review-draft.png" width="1080" height="2175" alt="A new Codex review draft already includes the branch and previous report" loading="lazy"></a><figcaption><strong>Review the handoff draft.</strong> The original branch and agent report are ready to send.</figcaption></figure>
+      <figure><a href="privacy-demo/07-connected-mac.png"><img src="privacy-demo/07-connected-mac.png" width="1080" height="2175" alt="The Environments screen showing the connected demo Mac" loading="lazy"></a><figcaption><strong>Pair with your Mac.</strong> Use a pairing code and keep your model login, tools and project files on the Mac.</figcaption></figure>
+      <figure><a href="privacy-demo/08-connection-options.png"><img src="privacy-demo/08-connection-options.png" width="1080" height="2175" alt="Add route showing cloud relay, private HTTPS, and SSH tunnel options" loading="lazy"></a><figcaption><strong>Choose a route.</strong> Connect over private HTTPS, a cloud relay, or an SSH tunnel.</figcaption></figure>
+      <figure><a href="privacy-demo/06-usage-history.png"><img src="privacy-demo/06-usage-history.png" width="1206" height="2429" alt="Usage showing Token history and totals for three agent providers in the iOS Simulator" loading="lazy"></a><figcaption><strong>Check Token usage.</strong> See history and totals by provider. Captured in the iOS Simulator.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="engines" id="engines">
+    <h2>Three agents, one project</h2>
+    <div class="grid">
+      <article><h3>Codex</h3><p>Open a desktop chat, check tool output, or edit a message queued on your Mac.</p></article>
+      <article><h3>Claude Code</h3><p>Resume a local session, send an attachment, or respond to an approval from your phone.</p></article>
+      <article><h3>DeepSeek Harness</h3><p>Open a Harness chat from the same project and manage queued messages and approvals.</p></article>
+    </div>
+  </section>
+  <section id="setup">
+    <div><h2>Get connected</h2><p>Pair directly with your Mac using a code. The Mac runs the agents using the model login, network and development tools you already set up.</p></div>
+    <ol>
+      <li><h3>Start the Mac bridge</h3><p>Download the bridge package from Releases (or use a source checkout) and run the install script. Keep the Mac awake and online.</p><code>bash install-mac.sh</code></li>
+      <li><h3>Install the mobile client and choose a route</h3><p>Android has a signed ARM64 APK on Releases. The iOS client can be built with Xcode. Set up private HTTPS on the same network or over Tailscale, a cloud relay, or an SSH tunnel.</p><a href="https://github.com/daetz-coder/MobileLink/releases/latest">Download for Android</a> · <a href="https://github.com/daetz-coder/MobileLink/tree/HEAD/upstream/t3code/apps/mobile#readme">iOS build guide</a></li>
+      <li><h3>Enter the address and pairing code</h3><p>Once connected, open a project and pick a chat to continue.</p><a href="https://github.com/daetz-coder/MobileLink#readme">Full setup instructions</a></li>
+    </ol>
+  </section>
+</main>
+<footer>MobileLink <span>Mac · Android · iOS</span></footer>
+</html>
