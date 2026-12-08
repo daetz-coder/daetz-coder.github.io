@@ -18,7 +18,13 @@ Mac 服务将 T3 的环境发现、配对、WebSocket 订阅、消息和队列�
 
 原生 App 提供简体中文和英文。连接 Mac 时使用该 Mac 的配对码。
 
-从源码安装 Mac 服务使用 `bash tools/install-mac.sh`；使用桥接包时在解压目录运行 `bash install-mac.sh`。原生客户端的构建命令在 `upstream/t3code/apps/mobile/README.md`。从 `upstream/t3code` 执行 `corepack pnpm install --frozen-lockfile` 后，可从 `apps/mobile` 执行 `APP_VARIANT=development corepack pnpm exec expo run:ios`。这套工程需要原生开发客户端。
+推荐一键安装：
+
+```sh
+curl -fsSL https://github.com/daetz-coder/MobileLink/releases/latest/download/install.sh | bash
+```
+
+离线使用或想先检查脚本时，解压 `MobileLink-bridge-macos.tar.gz` 后运行 `bash install-mac.sh`。从源码安装使用 `bash tools/install-mac.sh`。原生客户端的构建命令在 `upstream/t3code/apps/mobile/README.md`。从 `upstream/t3code` 执行 `corepack pnpm install --frozen-lockfile` 后，可从 `apps/mobile` 执行 `APP_VARIANT=development corepack pnpm exec expo run:ios`。这套工程需要原生开发客户端。
 
 安装移动端依赖后，设置 `CHECK_HOST` 为已部署服务地址，运行 `node upstream/t3code/apps/mobile/scripts/check-mobilecodex-host.mjs` 可验证 T3 原版数据格式和分页。运行 `node tools/native-roundtrip.mjs` 会创建临时目录和隔离的桌面会话，验证追加更正、编辑队列及版本冲突，并归档该测试会话。
 
@@ -43,7 +49,7 @@ node bridge/harness-setup.mjs status
 
 在 Mac 安装 Claude Code 并完成登录或配置模型后，更新 Mac 服务与原生 App。在「新建对话」选好项目和 **Claude Code** 即可发首条消息。项目列表与「最近」也会显示 Mac 的 Claude Code 本地会话，可打开历史、继续对话、停止当前轮，以及编辑或撤回排队中的文本。归档、置顶与重命名保存在 MobileLink。
 
-服务默认使用 Mac 上的 Claude Code 配置和模型，从 `~/.claude/projects` 读取会话。有自定义配置目录或安装位置时，可给服务设置 `CLAUDE_CONFIG_DIR` 或 `MOBILELINK_CLAUDE_BIN`（兼容旧名 `MOBILECODEX_CLAUDE_BIN`）。手机发起的轮次默认使用 Claude Code 的完全访问（`bypassPermissions`）模式，不逐条询问命令；在对话设置的权限模式里可以切回监督（`manual`）、自动接受编辑（`acceptEdits`）或自动（`auto`），此时待审批工具和提问会出现在原生会话里。桌面终端正在运行同一会话时，先结束该轮再从手机续聊。
+服务默认使用 Mac 上的 Claude Code 配置和模型，从 `~/.claude/projects` 读取会话。有自定义配置目录或安装位置时，可给服务设置 `CLAUDE_CONFIG_DIR` 或 `MOBILELINK_CLAUDE_BIN`（兼容旧名 `MOBILECODEX_CLAUDE_BIN`）。手机发起的轮次默认使用 Claude Code 的完全访问（`bypassPermissions`）模式，不逐条询问命令；在对话设置的权限模式里可以切回监督（`manual`）、自动接受编辑（`acceptEdits`）或自动（`auto`），此时待审批工具和提问会出现在原生会话里。桌面 App 或终端里正在运行的同一会话会实时接收手机消息：会话空闲时，消息直接送入该会话执行，桌面端显示为来自 MobileLink 的跨会话消息；会话正在执行时，手机会先排队，等这一轮结束后再送入。只有对话设置里选「监督」（`approval-required`）的会话仍按独立进程续聊，以便在手机上逐条审批；其余模式的桌面会话（包括 `default`、`plan`）都直接接收消息，产生的审批提示出现在桌面端。
 
 ## 手机连接同一台 Mac
 
@@ -75,6 +81,12 @@ bash tools/uninstall-mac.sh
 
 # 连同状态目录和日志一起删除
 bash tools/uninstall-mac.sh --purge-state
+```
+
+使用一键安装的用户可以直接运行：
+
+```sh
+curl -fsSL https://github.com/daetz-coder/MobileLink/releases/latest/download/uninstall-mac.sh | bash
 ```
 
 使用桥接包时，在解压目录把上面命令中的 `tools/` 换成当前目录，即 `bash uninstall-mac.sh`。
