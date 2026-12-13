@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MobileLink 把 Mac 上 Codex、Claude Code、Antigravity 和 DeepSeek Harness 的会话、审批和待办队列放到手机上。">
+  <meta name="description" content="MobileLink 把 Mac 上 Codex、Claude Code、Antigravity 与 Gemini Desktop 的会话、审批和待办队列放到手机上。">
   <title>MobileLink</title>
   <link rel="icon" href="showcase/icon.png">
   <style>
@@ -637,10 +637,10 @@
     <!-- Hero -->
     <section class="container hero">
       <img class="hero-icon" src="showcase/icon.png" width="64" height="64" alt="MobileLink">
-      <p class="hero-kicker">MobileLink 2.4.6</p>
+      <p class="hero-kicker">MobileLink 2.4.8</p>
       <h1 data-i18n="hero_title">Mac 上的开发 Agent，现在随身同行。</h1>
       <p class="hero-sub" data-i18n="hero_sub">
-        将 Mac 上运行的 Codex、Claude Code、Antigravity 与 DeepSeek Harness 会话、审批与待办队列无缝带到手机上。
+        将 Mac 上运行的 Codex、Claude Code、Antigravity 与 Gemini Desktop 会话、审批与待办队列无缝带到手机上。
       </p>
       <div class="hero-cta">
         <a class="btn btn-blue" href="#downloads" data-i18n="hero_btn_dl">下载安装包</a>
@@ -656,12 +656,12 @@
         </div>
 
         <div class="segmented" role="tablist" aria-label="界面切换">
-          <button class="seg-btn active" type="button" data-img="showcase/privacy-demo/01-project-agents.png" data-cap-zh="同一项目页查看 Codex、Claude Code 与 DeepSeek Harness 的进度、排队数与子代理。" data-cap-en="View Codex, Claude Code, and DeepSeek Harness progress, queues, and subagents in one project." data-i18n="tab_1">项目总览</button>
+          <button class="seg-btn active" type="button" data-img="showcase/privacy-demo/01-project-agents.png" data-cap-zh="同一项目页查看 Codex、Claude Code 与 Antigravity 的进度、排队数与子代理。" data-cap-en="View Codex, Claude Code, and Antigravity progress, queues, and subagents in one project." data-i18n="tab_1">项目总览</button>
           <button class="seg-btn" type="button" data-img="showcase/privacy-demo/03-edit-queue.png" data-cap-zh="上一条还在运行，已排进队列的下一条 Codex 指令可在执行前随时修改或撤回。" data-cap-en="Edit or cancel queued Codex prompts on your phone before execution begins." data-i18n="tab_2">队列编辑</button>
           <button class="seg-btn" type="button" data-img="showcase/privacy-demo/09-code-diff.png" data-cap-zh="直接在手机端核对 Git 差异，并一键带着分支与报告交给另一个 Agent 复核。" data-cap-en="Inspect Git diffs on mobile and hand off branches and reports to another agent." data-i18n="tab_3">代码差异</button>
           <button class="seg-btn" type="button" data-img="showcase/privacy-demo/08-connection-options.png" data-cap-zh="支持局域网 HTTPS、Tailscale 私网、云服务器中转与 SSH 隧道四种连接线路。" data-cap-en="Connect via LAN HTTPS, Tailscale, cloud relay, or SSH tunnel with prioritized fallback routes." data-i18n="tab_4">连接线路</button>
         </div>
-        <p class="stage-caption" id="stageCaption">同一项目页查看 Codex、Claude Code 与 DeepSeek Harness 的进度、排队数与子代理。</p>
+        <p class="stage-caption" id="stageCaption">同一项目页查看 Codex、Claude Code 与 Antigravity 的进度、排队数与子代理。</p>
       </div>
     </section>
 
@@ -788,10 +788,10 @@
 
           <article class="bento-tile wide">
             <div>
-              <h3>DeepSeek Harness</h3>
-              <p data-i18n="eng_dsh">从同一项目列表新建或继续对话，管理待处理队列并处理单次审批。</p>
+              <h3>Gemini Desktop</h3>
+              <p data-i18n="eng_gemini">通过辅助功能驱动 Mac 上的 Gemini 桌面 App：按挂载文件夹同步侧栏会话、导入历史、切换模型与审批弹窗，并实时投影思考与计划步骤。</p>
             </div>
-            <span class="bento-note" data-i18n="eng_dsh_note">局域网网关适配</span>
+            <span class="bento-note" data-i18n="eng_gemini_note">桌面 App 无障碍驱动 + 实时同步</span>
           </article>
 
           <article class="bento-tile wide">
@@ -872,7 +872,36 @@
         <div class="changelog-list">
           <article class="release-card">
             <div class="release-meta">
-              <span class="release-badge latest" data-i18n="cl_1_badge">2.4.6 · 最新</span>
+              <span class="release-badge latest" data-i18n="cl_248_badge">2.4.8 · 最新</span>
+              <span class="release-date">2026-12-13</span>
+            </div>
+            <div class="release-body">
+              <h3 data-i18n="cl_248_t">Gemini Desktop 运行态实时同步与轮询优化</h3>
+              <ul class="release-points">
+                <li data-i18n="cl_248_p1">Mac 侧栏直接识别「进行中」对话与停止按钮状态，桌面端主动发起的任务在手机会话列表中同步显示为运行中。</li>
+                <li data-i18n="cl_248_p2">手机正在查看的 Gemini 会话按 2.5 秒轮询刷新思考摘要与计划步骤，桌面完成后自动拉取最终回复并原地补齐。</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="release-card">
+            <div class="release-meta">
+              <span class="release-badge" data-i18n="cl_0_badge">2.4.7</span>
+              <span class="release-date">2026-12-13</span>
+            </div>
+            <div class="release-body">
+              <h3 data-i18n="cl_0_t">Gemini Desktop 接入与实时同步</h3>
+              <ul class="release-points">
+                <li data-i18n="cl_0_p1">新增 Gemini Desktop 第四引擎：按挂载文件夹自动同步侧栏会话，导入桌面历史，并支持队列插队、模型切换与桌面审批。</li>
+                <li data-i18n="cl_0_p2">手机打开已绑定的 Gemini 会话会自动增量同步，Mac 上直接发起的新提问、进行中思考与计划步骤约 5 秒刷新，完成后原地补齐回复。</li>
+                <li data-i18n="cl_0_p3">新增 approval-required / full-access 运行模式；线程状态跟随最后一轮，后台同步只在目标对话已选中时读取，不抢占 Mac 当前对话。</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="release-card">
+            <div class="release-meta">
+              <span class="release-badge" data-i18n="cl_1_badge">2.4.6</span>
               <span class="release-date">2026-12-08</span>
             </div>
             <div class="release-body">
@@ -1006,7 +1035,7 @@
 
   <footer style="background: var(--bg);">
     <div class="container footer-inner">
-      <div>MobileLink · v2.4.6 · MIT License</div>
+      <div>MobileLink · v2.4.8 · MIT License</div>
       <div class="footer-links">
         <a href="https://github.com/daetz-coder/MobileLink">GitHub</a>
         <a href="https://github.com/daetz-coder/MobileLink/releases/latest">Releases</a>
@@ -1027,7 +1056,7 @@
           nav_directory: "导航",
           nav_cta: "获取",
           hero_title: "Mac 上的开发 Agent，现在随身同行。",
-          hero_sub: "将 Mac 上运行的 Codex、Claude Code、Antigravity 与 DeepSeek Harness 会话、审批与待办队列无缝带到手机上。",
+          hero_sub: "将 Mac 上运行的 Codex、Claude Code、Antigravity 与 Gemini Desktop 会话、审批与待办队列无缝带到手机上。",
           hero_btn_dl: "下载安装包",
           hero_btn_video: "观看演示短片 ›",
           tab_1: "项目总览",
@@ -1055,6 +1084,8 @@
           eng_claude_note: "原生会话与审批支持",
           eng_ag: "同时索引 IDE 与 CLI 会话历史，通过 ACP 动态发现模型与推理强度，支持 4 档权限模式、手机端工具审批卡片与 Token 用量统计。",
           eng_ag_note: "IDE & CLI 双目录 + ACP 实时审批",
+          eng_gemini: "通过辅助功能驱动 Mac 上的 Gemini 桌面 App：按挂载文件夹同步侧栏会话、导入历史、切换模型与审批弹窗，并实时投影思考与计划步骤。",
+          eng_gemini_note: "桌面 App 无障碍驱动 + 实时同步",
           eng_dsh: "从同一项目列表新建或继续对话，管理待处理队列并处理单次审批。",
           eng_dsh_note: "局域网网关适配",
           feat_1_t: "代码差异与跨 Agent 复核",
@@ -1073,7 +1104,16 @@
           qs_3_d: "在手机「设置 → 管理环境」点 ＋，填入地址与 Mac 上的配对码即可开始使用。",
           cl_title: "更新记录",
           cl_sub: "近期版本的核心功能演进、性能提升与分发结构优化。",
-          cl_1_badge: "2.4.6 · 最新",
+          cl_248_badge: "2.4.8 · 最新",
+          cl_248_t: "Gemini Desktop 运行态实时同步与轮询优化",
+          cl_248_p1: "Mac 侧栏直接识别「进行中」对话与停止按钮状态，桌面端主动发起的任务在手机会话列表中同步显示为运行中。",
+          cl_248_p2: "手机正在查看的 Gemini 会话按 2.5 秒轮询刷新思考摘要与计划步骤，桌面完成后自动拉取最终回复并原地补齐。",
+          cl_0_badge: "2.4.7",
+          cl_0_t: "Gemini Desktop 接入与实时同步",
+          cl_0_p1: "新增 Gemini Desktop 第四引擎：按挂载文件夹自动同步侧栏会话，导入桌面历史，并支持队列插队、模型切换与桌面审批。",
+          cl_0_p2: "手机打开已绑定的 Gemini 会话会自动增量同步，Mac 上直接发起的新提问、进行中思考与计划步骤约 5 秒刷新，完成后原地补齐回复。",
+          cl_0_p3: "新增 approval-required / full-access 运行模式；线程状态跟随最后一轮，后台同步只在目标对话已选中时读取，不抢占 Mac 当前对话。",
+          cl_1_badge: "2.4.6",
           cl_1_t: "桥接层稳定性与流式增强",
           cl_1_p1: "Claude 与 Antigravity 会话在 Print 模式下实时推送思考过程、工具调用与子代理进度，中断或报错时保留已产生的思考内容。",
           cl_1_p2: "会话列表变化即时刷新，归档会话也可预览文件与 Git 状态；VCS 轮询退订后自动停止，增量序号不再与快照撞号。",
@@ -1119,7 +1159,7 @@
           nav_directory: "Directory",
           nav_cta: "Get",
           hero_title: "Your Mac coding agents, now in your pocket.",
-          hero_sub: "Bring your Mac Codex, Claude Code, Antigravity, and DeepSeek Harness sessions, approvals, and prompt queues to your phone.",
+          hero_sub: "Bring your Mac Codex, Claude Code, Antigravity, and Gemini Desktop sessions, approvals, and prompt queues to your phone.",
           hero_btn_dl: "Download",
           hero_btn_video: "Watch walkthrough ›",
           tab_1: "Overview",
@@ -1147,6 +1187,8 @@
           eng_claude_note: "Native session & approval support",
           eng_ag: "Indexes both IDE and CLI sessions, discovers models and reasoning levels via ACP, and supports 4 permission modes, mobile approval cards, and token usage.",
           eng_ag_note: "IDE & CLI + ACP live approvals",
+          eng_gemini: "Drives the Gemini desktop app through macOS accessibility: syncs sidebar chats by mounted folder, imports history, switches models, relays approvals, and projects live thinking and plan steps.",
+          eng_gemini_note: "Accessibility-driven desktop sync",
           eng_dsh: "Start or continue Harness chats from the same project list, manage queues, and handle approvals.",
           eng_dsh_note: "LAN gateway integration",
           feat_1_t: "Git diffs and agent handoff",
@@ -1165,7 +1207,16 @@
           qs_3_d: "Open Settings → Environments → + on your phone and enter the address and pairing key.",
           cl_title: "Release notes",
           cl_sub: "Recent updates across engines, streaming performance, and distribution.",
-          cl_1_badge: "2.4.6 · Latest",
+          cl_248_badge: "2.4.8 · Latest",
+          cl_248_t: "Gemini Desktop live run tracking & polling",
+          cl_248_p1: "Reads in-progress sidebar labels and active stop buttons on Mac so desktop-initiated Gemini runs appear as running on your phone.",
+          cl_248_p2: "Watched Gemini threads poll every 2.5 seconds for live progress and automatically pull and merge the final reply once the desktop finishes.",
+          cl_0_badge: "2.4.7",
+          cl_0_t: "Gemini Desktop engine & live sync",
+          cl_0_p1: "Added Gemini Desktop as the fourth engine, syncing sidebar chats by mounted folder, importing desktop history, and supporting queue steering, model switching, and desktop approvals.",
+          cl_0_p2: "Opening a bound Gemini chat on the phone now pulls new Mac-side prompts, live thinking, and plan steps about every 5 seconds, then fills in the final reply in place.",
+          cl_0_p3: "Added approval-required and full-access runtime modes. Thread status follows the newest turn, and background sync only reads the Mac's selected chat instead of taking it over.",
+          cl_1_badge: "2.4.6",
           cl_1_t: "Bridge reliability & live streaming",
           cl_1_p1: "Claude and Antigravity sessions now stream thinking, tool calls, and subagent progress in print mode, and keep generated reasoning when a turn is interrupted or fails.",
           cl_1_p2: "Catalog changes refresh immediately and archived sessions can preview files and Git status. VCS polls stop after unsubscribe, and delta sequence numbers no longer collide with snapshots.",
