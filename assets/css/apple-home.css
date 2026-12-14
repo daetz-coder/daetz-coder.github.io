@@ -272,8 +272,8 @@ img { display: block; max-width: 100%; height: auto; }
   font-weight: 500;
 }
 .card-visual {
-  margin-top: auto;
-  padding-top: 26px;
+  margin-top: 26px;
+  padding-top: 0;
 }
 .card-wide .card-visual {
   margin-top: 0;
@@ -478,8 +478,6 @@ img { display: block; max-width: 100%; height: auto; }
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  aspect-ratio: 16 / 10;
 }
 .eval-bar {
   display: flex;
