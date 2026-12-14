@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8fafc">
+<meta name="description" content="daetz 的完整项目归档，按方向检索 Agent、RAG、开发工具与机器学习复现。">
+<title>项目归档 · daetz</title>
+<link rel="canonical" href="https://daetz-coder.github.io/archive/">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/77006398?v=4&amp;s=64">
+<link rel="stylesheet" href="/assets/css/repository.css?v=20261214">
+<script defer src="/assets/js/repository.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到主要内容</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="wordmark" href="/"><span>daetz</span><span class="wordmark-slash" aria-hidden="true">/</span> 项目归档</a>
+    <nav class="top-links" aria-label="站点导航">
+      <a href="/">主页</a>
+      <a href="/archive/" aria-current="page">归档</a>
+      <a href="/portfolio/notes/">文章</a>
+      <a href="https://github.com/daetz-coder">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap repository showcase-home" id="content" tabindex="-1">
+  <nav class="breadcrumbs" aria-label="面包屑"><a href="/">主页</a><span aria-hidden="true">/</span><span>项目归档</span></nav>
+  <header class="repo-heading" id="top">
+    <div class="hero-intro">
+      <h1>全部项目归档</h1>
+      <p>包含主力开源系统、历史研究复现与早期课程 / 练手项目，支持按分类和关键词检索。</p>
+    </div>
+  </header>
+
+  <section class="index-section" id="projects" aria-labelledby="index-title">
+    <span id="project-catalog"></span>
+    <div class="index-head">
+      <div class="index-head-title">
+        <h2 id="index-title">按方向浏览</h2>
+        <p id="result-count" aria-live="polite">25 个项目</p>
+      </div>
+      <div class="search-field" hidden>
+        <label class="sr-only" for="project-search">搜索项目</label>
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="project-search" type="search" autocomplete="off" placeholder="搜索项目、技术栈或关键词…">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+    </div>
+    <div class="filters" role="group" aria-label="项目分类" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">全部 <span>25</span></button>
+      <button type="button" data-filter="agent" aria-pressed="false">Agent 系统与协作 <span>5</span></button>
+      <button type="button" data-filter="rag" aria-pressed="false">知识检索与 RAG <span>2</span></button>
+      <button type="button" data-filter="dsh" aria-pressed="false">DeepSeek Harness 工具 <span>2</span></button>
+      <button type="button" data-filter="ml" aria-pressed="false">机器学习与研究复现 <span>9</span></button>
+      <button type="button" data-filter="tool" aria-pressed="false">开发与创意工具 <span>7</span></button>
+    </div>
+    <div class="catalog-groups">
+    <section class="catalog-group" data-project-group id="group-agent" aria-labelledby="heading-agent">
+      <header class="group-heading" id="agent">
+        <h3 id="heading-agent">Agent 系统与协作</h3>
+        <p>多端 Coding Agent 协作、企业工单自动化与执行轨迹评估。</p>
+      </header>
+      <ul class="repo-list">
+      <li class="repo-row" data-category="agent">
+        <a class="repo-main" href="https://github.com/daetz-coder/MobileLink">
+          <span class="repo-name">MobileLink</span>
+          <span class="repo-desc">手机端多 Coding Agent 协作工作台：Mac 路由消息、审批与队列，连接 Codex、Claude Code、Antigravity 与 Gemini Desktop。</span>
+          <span class="repo-tech">TypeScript · Node.js · Mobile</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="agent">
+        <a class="repo-main" href="/portfolio/deepsupport-os/">
+          <span class="repo-name">DeepSupport OS</span>
+          <span class="repo-desc">企业 IT 支持 Agent：核对 M365 账号与工单，按 SOP 排障，写操作需人工审批。</span>
+          <span class="repo-tech">Vue 3 · LangGraph · MCP</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="agent">
+        <a class="repo-main" href="/portfolio/agent-eval-platform/">
+          <span class="repo-name">Agent Runtime Evaluation Platform</span>
+          <span class="repo-desc">Python / JS SDK 采集运行轨迹，评估规划、工具调用和检索等维度，支持增量回归。</span>
+          <span class="repo-tech">Python SDK · JS SDK · LLM-as-Judge</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="agent">
+        <a class="repo-main" href="/projects/agentlink/">
+          <span class="repo-name">AgentLink</span>
+          <span class="repo-desc">Claude Code 手机协作：手机审批、回答问题、同一会话继续。WebSocket 双向桥接。</span>
+          <span class="repo-tech">Flutter · Node.js · WebSocket</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="agent">
+        <a class="repo-main" href="/projects/agentforge/">
+          <span class="repo-name">AgentForge</span>
+          <span class="repo-desc">Windows 控制台：自动检测用量上限、切换账户并同会话续跑。</span>
+          <span class="repo-tech">Python · Flutter · FastAPI</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      </ul>
+    </section>
+
+    <section class="catalog-group" data-project-group id="group-rag" aria-labelledby="heading-rag">
+      <header class="group-heading">
+        <h3 id="heading-rag">知识检索与 RAG</h3>
+        <p>中文企业报告问答、引用核查与个人知识库。</p>
+      </header>
+      <ul class="repo-list">
+      <li class="repo-row" data-category="rag">
+        <a class="repo-main" href="/portfolio/raglab/">
+          <span class="repo-name">RAGLab</span>
+          <span class="repo-desc">Docling 解析 PDF，Qdrant 混合召回，回答带原文依据与评测看板。</span>
+          <span class="repo-tech">Docling · Qdrant · FastAPI</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="rag">
+        <a class="repo-main" href="/projects/wiki-agent/">
+          <span class="repo-name">wiki-agent</span>
+          <span class="repo-desc">AI 驱动个人知识库：对话即录入、搜索即召回，LangGraph 编排。</span>
+          <span class="repo-tech">LangGraph · FastAPI · Vue3</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      </ul>
+    </section>
+
+    <section class="catalog-group" data-project-group id="group-dsh" aria-labelledby="heading-dsh">
+      <header class="group-heading">
+        <h3 id="heading-dsh">DeepSeek Harness 工具</h3>
+        <p>桌面多会话工作台和 Android 远程接入。</p>
+      </header>
+      <ul class="repo-list">
+      <li class="repo-row" data-category="dsh">
+        <a class="repo-main" href="/portfolio/dsh-multi-chat/">
+          <span class="repo-name">DSH Multi Chat</span>
+          <span class="repo-desc">DeepSeek Harness 多会话并行视图与认证局域网网关。</span>
+          <span class="repo-tech">TypeScript · React · Cordis</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="dsh">
+        <a class="repo-main" href="/projects/dsh-mobile/">
+          <span class="repo-name">DSH Mobile</span>
+          <span class="repo-desc">Android 端扫码连接桌面会话，PIN 配对后远程查看并续聊。</span>
+          <span class="repo-tech">Android · Capacitor</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      </ul>
+    </section>
+
+    <section class="catalog-group" data-project-group id="group-ml" aria-labelledby="heading-ml">
+      <header class="group-heading" id="ml">
+        <h3 id="heading-ml">机器学习与研究复现</h3>
+        <p>信号分类、视觉检测、轨迹预测和小样本学习。</p>
+      </header>
+      <ul class="repo-list">
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/radioml-cnn/">
+          <span class="repo-name">RadioML CNN</span>
+          <span class="repo-desc">调制信号识别：MLP / CNN / ResNet 对比实验。</span>
+          <span class="repo-tech">PyTorch · CNN · ResNet · 信号处理</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/radioml-benchmark/">
+          <span class="repo-name">RadioML Benchmark</span>
+          <span class="repo-desc">RadioML2016.10a 调制信号识别基准：多模型统一评估。</span>
+          <span class="repo-tech">AMC · Baseline</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/cicddos2019-detection/">
+          <span class="repo-name">DDoS 检测</span>
+          <span class="repo-desc">CIC-DDoS2019 网络入侵检测，含 PCA/t-SNE 分析与数据可视化。</span>
+          <span class="repo-tech">机器学习 · 深度学习 · PCA · t-SNE</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/metal-surface-defects/">
+          <span class="repo-name">金属缺陷检测</span>
+          <span class="repo-desc">金属表面缺陷检测实战，工业质检方向。</span>
+          <span class="repo-tech">计算机视觉 · CNN · 工业质检</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/vectornet-replication/">
+          <span class="repo-name">VectorNet 复现</span>
+          <span class="repo-desc">VectorNet 轨迹预测复现，含可直接运行的 mini 数据集。</span>
+          <span class="repo-tech">VectorNet · 自动驾驶 · 图网络</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/pytorch-maml/">
+          <span class="repo-name">Pytorch-MAML</span>
+          <span class="repo-desc">Omniglot few-shot 元学习：MAML 复现与讲解。</span>
+          <span class="repo-tech">MAML · Few-shot · 元学习</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/emotion-detection/">
+          <span class="repo-name">情绪识别</span>
+          <span class="repo-desc">实时人脸情绪识别，Server/Local 双端部署。</span>
+          <span class="repo-tech">计算机视觉 · EfficientNet</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/trajectory-prediction/">
+          <span class="repo-name">TrajectoryPrediction</span>
+          <span class="repo-desc">NuScenes 轨迹预测实践：数据管线、模型训练与评估。</span>
+          <span class="repo-tech">NuScenes · Python</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="ml">
+        <a class="repo-main" href="/projects/mesh-denoising/">
+          <span class="repo-name">Mesh-Denoising</span>
+          <span class="repo-desc">网格去噪方法复现：「Non-Iterative, Feature-Preserving Mesh Smoothing」。</span>
+          <span class="repo-tech">几何 · Python · 复现</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      </ul>
+    </section>
+
+    <section class="catalog-group" data-project-group id="group-tool" aria-labelledby="heading-tool">
+      <header class="group-heading">
+        <h3 id="heading-tool">开发与创意工具</h3>
+        <p>自动化编码、Git 周报、游戏资产提取与早期应用实践。</p>
+      </header>
+      <ul class="repo-list">
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/portfolio/pixel-asset-workshop/">
+          <span class="repo-name">Pixel Asset Workshop</span>
+          <span class="repo-desc">用视频拆帧、去底和筛选生成多角色透明精灵图，并在 Godot 训练场对照。</span>
+          <span class="repo-tech">SpriteFrame · Godot · 透明 PNG</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/projects/curloop/">
+          <span class="repo-name">CurLoop</span>
+          <span class="repo-desc">无人值守 Cursor 编码循环：CDP 驱动真实 Cursor，自动换号并接入原会话。</span>
+          <span class="repo-tech">CDP · Cursor · Python · Node.js</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/projects/git-reporter/">
+          <span class="repo-name">git-reporter</span>
+          <span class="repo-desc">从 git 提交历史自动生成日/周/月报，双语输出、多输出模式，5 秒生成工作汇报。</span>
+          <span class="repo-tech">Claude Code · Skill · LLM</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/projects/storage-lens/">
+          <span class="repo-name">Storage-Lens</span>
+          <span class="repo-desc">离线手机存储分析器：Treemap 可视化空间去向，安全识别重复文件与大文件。</span>
+          <span class="repo-tech">Android · Flutter · Treemap · 离线</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/projects/research-tools/">
+          <span class="repo-name">research-tools</span>
+          <span class="repo-desc">理工科科研工具集合：文献管理、论文写作、数据处理全流程工具与教程。</span>
+          <span class="repo-tech">文献 · 写作 · 数据 · 教程</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/projects/campus-recycling-mall/">
+          <span class="repo-name">校园旧物回收商城</span>
+          <span class="repo-desc">校园旧物回收商城：买家卖家双角色，JWT、MybatisPlus、ElementUI。</span>
+          <span class="repo-tech">Vue2 · Springboot · JWT · ElementUI</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="repo-row" data-category="tool">
+        <a class="repo-main" href="/projects/transform-and-ids/">
+          <span class="repo-name">TransformAndIDS</span>
+          <span class="repo-desc">数据挖掘 + 网络入侵检测：特征变换与检测建模，附可演示分析流程。</span>
+          <span class="repo-tech">Data Mining · IDS · Python · Demo</span>
+          <span class="row-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      </ul>
+    </section>
+    </div>
+    <div class="no-results" hidden>
+      <p>没有匹配的项目。试试项目名、技术名，或切换到全部分类。</p>
+      <button type="button" id="reset-search">清除搜索与筛选</button>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="/">daetz</a>
+    <nav aria-label="站点链接"><a href="mailto:3446914219@qq.com">邮件</a><a href="https://github.com/daetz-coder">GitHub ↗</a></nav>
+  </div>
+</footer>
+</body>
+</html>
